@@ -1,5 +1,3 @@
-## NX°
-
 Goldlabel Apps Ltd  
 UK Limited Company 5460545  
 Office 5854, 321-323 High Road,  
