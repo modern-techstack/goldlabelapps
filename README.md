@@ -1,7 +1,4 @@
-Goldlabel Apps Ltd  
-UK Limited Company 5460545  
-Office 5854, 321-323 High Road,  
-Chadwell Heath, Essex RM6 6AX   
+Goldlabel Apps Ltd   
 
 📞 +44 07745763122  
 🔗 [goldlabel.apps@gmail.com](mailto:goldlabel.apps@gmail.com)  
